@@ -1,0 +1,24 @@
+{
+  "name": "mini-web-framework",
+  "version": "1.0.0",
+  "description": "A simple and lightweight web-framework for Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web",
+    "app",
+    "http",
+    "application",
+    "framework",
+    "middleware"
+  ],
+  "author": "Yanpin Chou-Li",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "path-to-regexp": "^8.3.0",
+    "qs": "^6.14.1"
+  }
+}
